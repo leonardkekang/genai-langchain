@@ -1,0 +1,3 @@
+LlamaIndex is a powerful tool that allows you to structure and query your data using large language models.
+It supports various backends, including OpenAI, Azure OpenAI, and others.
+You can use it to build question-answering systems, chatbots, and more.
